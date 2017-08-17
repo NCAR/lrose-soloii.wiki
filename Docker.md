@@ -2,6 +2,29 @@
 
 The `ncareol/soloii` **Docker** image is hosted on **Docker Hub**: <https://hub.docker.com/r/ncareol/soloii/>.
 
+## Prerequisites
+
+### Docker
+
+[Docker](https://www.docker.com/) must be installed.
+
+**Linux**: **Docker** is typically available as the `docker` package in **Linux** distributions' package managers. In **RHEL 6** and the 6 series of **RHEL**-derived distributions, *e.g.* **CentOS 6** and **Scientific Linux 6**, **Docker** is available as the `docker-io` package.
+
+**macOS**: [Docker for Mac](https://www.docker.com/docker-mac)
+
+**Windows**: [Docker for Windows](https://www.docker.com/docker-windows)
+
+### X
+
+An **X** window server must be installed. If you are running a desktop environment, *e.g.* https://www.docker.com/docker-windows or **KDE**, then this prerequisite is satisfied.
+
+**macOS**: [**XQuartz**](https://www.xquartz.org/) is a popular **X** window system for **macOS** that has been used to run `lrose-soloii` on **macOS**. Please see the [**X11**](#x11) section below for authorizing **X11** connections.
+
+**Windows**: a variety of **X** window systems are available, including:
+
+- [MobaXterm](http://mobaxterm.mobatek.net)
+- [Cygwin/X](http://x.cygwin.com/)
+
 ## Entrypoint
 
 This image provides an [`entrypoint`](https://docs.docker.com/engine/reference/builder/#entrypoint) that can accept a directory as an argument.
