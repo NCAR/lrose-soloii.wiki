@@ -25,6 +25,16 @@ An **X** window server must be installed. If you are running a desktop environme
 - [MobaXterm](http://mobaxterm.mobatek.net)
 - [Cygwin/X](http://x.cygwin.com/)
 
+## soloii-docker Helper Script
+
+The easiest way to run `lrose-soloii` on **Linux** and **macOS** is via the [`soloii-docker`](https://raw.githubusercontent.com/NCAR/lrose-soloii/master/docker/soloii-docker) helper script. Download the script, make it executable, and then run it w/ the path to a directory containing data files. *E.g.*
+
+```sh
+curl -O https://raw.githubusercontent.com/NCAR/lrose-soloii/master/docker/soloii-docker
+chmod +x soloii-docker
+./soloii-docker /path/to/data
+```
+
 ## Entrypoint
 
 This image provides an [`entrypoint`](https://docs.docker.com/engine/reference/builder/#entrypoint) that can accept a directory as an argument.
