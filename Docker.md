@@ -16,9 +16,9 @@ The `ncareol/soloii` **Docker** image is hosted on **Docker Hub**: <https://hub.
 
 ### X
 
-An **X** window server must be installed. If you are running a desktop environment, *e.g.* https://www.docker.com/docker-windows or **KDE**, then this prerequisite is satisfied.
+An **X** window server must be installed. If you are running a desktop environment, *e.g.* **GNOME** or **KDE**, then this prerequisite is satisfied.
 
-**macOS**: [**XQuartz**](https://www.xquartz.org/) is a popular **X** window system for **macOS** that has been used to run `lrose-soloii` on **macOS**. Please see the [**X11**](#x11) section below for authorizing **X11** connections.
+**macOS**: [**XQuartz**](https://www.xquartz.org/) is a popular **X** window system for **macOS** that has been used to run `lrose-soloii` on **macOS**. Please see the [**X11**](#x11) section below for authorizing **X11** connections. **Xquartz.app** must be started when for `lrose-soloii` to run as an **X** application.
 
 **Windows**: a variety of **X** window systems are available, including:
 
