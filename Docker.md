@@ -6,13 +6,48 @@ The `ncareol/soloii` **Docker** image is hosted on **Docker Hub**: <https://hub.
 
 ### Docker
 
-[Docker](https://www.docker.com/) must be installed.
+[Docker](https://www.docker.com/) must be installed and running.
 
-**Linux**: **Docker** is typically available as the `docker` package in **Linux** distributions' package managers. In **RHEL 6** and the 6 series of **RHEL**-derived distributions, *e.g.* **CentOS 6** and **Scientific Linux 6**, **Docker** is available as the `docker-io` package.
+#### Linux
 
-**macOS**: [Docker for Mac](https://www.docker.com/docker-mac)
+- **Docker** is typically available as the `docker` package in **Linux** distributions' package managers. In **RHEL 6** and the 6 series of **RHEL**-derived distributions, *e.g.* **CentOS 6** and **Scientific Linux 6**, **Docker** is available as the `docker-io` package.
 
-**Windows**: [Docker for Windows](https://www.docker.com/docker-windows)
+- Start **Docker**:
+  - For distributions w/ **systemd**-based init systems:
+
+    ```sh
+    sudo systemctl enable docker
+    sudo systemctl start docker
+    ```
+
+  - For distributions w/ **Sys-V**-based init systems:
+
+    ```sh
+    sudo service docker start
+    ```
+
+    To set **Docker** to start on boot in **Sys-V**-based init systems:
+
+    ```sh
+    sudo chkconfig --add docker
+    ```
+
+- Create `docker` group and add your user to it:
+
+    ```sh
+    sudo groupadd docker
+    sudo usermod -aG docker `whoami`
+    ```
+
+  *You will then need to restart **Docker** and open a new shell session for your user to recognize that it has been added to the `docker` group.*
+
+#### macOS
+
+Install [Docker for Mac](https://www.docker.com/docker-mac) and open **Docker.app**
+
+#### Windows
+
+Install and run [Docker for Windows](https://www.docker.com/docker-windows)
 
 ### X
 
