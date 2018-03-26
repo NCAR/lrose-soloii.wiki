@@ -70,6 +70,14 @@ chmod +x soloii-docker
 ./soloii-docker /path/to/data
 ```
 
+The `soloii` version can be specified as a second, optional argument to the `soloii-docker` script, *e.g.*
+
+```sh
+./soloii-docker /path/to/data 1.18
+```
+
+At this time, `1.20` is the latest and default version, while only `1.18` is available as an alternate version. For a complete list of versions of **Docker** `soloii` that are available, see <https://hub.docker.com/r/ncareol/soloii/tags/>
+
 ## Entrypoint
 
 This image provides an [`entrypoint`](https://docs.docker.com/engine/reference/builder/#entrypoint) that can accept a directory as an argument.
